@@ -6,7 +6,7 @@
 
 **For future Claude Code chats, include this instruction:**
 
-> "Before we start coding, please read and follow the Semgrep coding standards documented in `/Users/kylenorthcutt/Code/semgrep-utilities/SEMGREP_CODING_STANDARDS.md`. Apply these standards throughout our development session."
+> "Before we start coding, please read and follow the Semgrep coding standards documented in https://github.com/kyle-semgrep/Semgrep_Coding_Standards. Apply these standards throughout our development session."
 
 ---
 
